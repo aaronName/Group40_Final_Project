@@ -78,7 +78,7 @@ npm run dev -- --port 5173 --strictPort
 | 資料夾 | 內容 | 資料來源 |
 | --- | --- | --- |
 | [human_as_member_c/](./human_as_member_c/) | 案例紀錄、發現紀錄、截圖、操作指南 | 依該資料夾 README，為 **AI 模擬**組員 C 的操作，不是真人資料 |
-| [human_as_member_d/](./human_as_member_d/) | 案例紀錄、發現紀錄、截圖、交件說明 | D 表示由本人操作完成；但交件說明標題為「AI 檢查組」，並使用讀頁工具判讀，**疑點尚未釐清**，見 [裁決說明](./docs-private/ADJUDICATION_NOTES.md) |
+| [human_as_member_d/](./human_as_member_d/) | 案例紀錄、發現紀錄、截圖、交件說明 | D 表示由本人操作完成，已事後說明部分疑點；讀頁工具、瀏覽器版本與缺少報讀內容等**疑點尚未釐清**，見 [裁決說明](./docs-private/ADJUDICATION_NOTES.md) |
 
 兩份紀錄依交件時原樣保存，未修改內容（`D_case_log.csv` 部分列的引號不成對，讀取時欄位可能錯位）。案例代碼對應依症狀推定（B 未提供 10.8.0.2 的映射表）。在報告中使用這些資料計算偵測率、耗時或比較自動化與人工檢查時，須如實註明資料來源與上述限制。
 
