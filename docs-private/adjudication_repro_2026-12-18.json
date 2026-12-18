@@ -1,0 +1,285 @@
+{
+ "browser": "159.0.8154.108",
+ "results": {
+  "N01": {
+   "fixed": {
+    "name": "name-label",
+    "axName": "姓名"
+   },
+   "variant": {
+    "name": null,
+    "axName": ""
+   }
+  },
+  "N02": {
+   "fixed": {
+    "ariaLabel": "收藏網頁設計活動",
+    "text": ""
+   },
+   "variant": {
+    "ariaLabel": null,
+    "text": ""
+   }
+  },
+  "N03": {
+   "fixed": {
+    "labelFor": "email",
+    "labels": 1,
+    "axName": "電子郵件"
+   },
+   "variant": {
+    "labelFor": "email-missing",
+    "labels": 0,
+    "axName": ""
+   }
+  },
+  "V01": {
+   "fixed": {
+    "color": "rgb(73, 98, 90)",
+    "bg": "rgb(250, 249, 245)",
+    "size": "17px",
+    "ratio": 6.27
+   },
+   "variant": {
+    "color": "rgb(170, 170, 170)",
+    "bg": "rgb(255, 255, 255)",
+    "size": "17px",
+    "ratio": 2.32
+   }
+  },
+  "V02": {
+   "fixed": {
+    "color": "rgb(82, 103, 94)",
+    "bg": "rgb(255, 255, 255)",
+    "size": "13px",
+    "ratio": 6.07
+   },
+   "variant": {
+    "color": "rgb(170, 170, 170)",
+    "bg": "rgb(255, 255, 255)",
+    "size": "13px",
+    "ratio": 2.32
+   }
+  },
+  "V03": {
+   "fixed": {
+    "color": "rgb(164, 44, 37)",
+    "bg": "rgb(255, 255, 255)",
+    "size": "14px",
+    "ratio": 7.08
+   },
+   "variant": {
+    "color": "rgb(228, 160, 160)",
+    "bg": "rgb(255, 255, 255)",
+    "size": "14px",
+    "ratio": 2.14
+   }
+  },
+  "O01": {
+   "fixed": {
+    "tabSeq": [
+     "A:拾校園拾光CAMPUS MOMENTS",
+     "A:探索活動",
+     "A:本週精選",
+     "A:探索活動",
+     "A:活動詳細資料",
+     "name",
+     "email",
+     "consent"
+    ],
+    "tabindex": null
+   },
+   "variant": {
+    "tabSeq": [
+     "A:拾校園拾光CAMPUS MOMENTS",
+     "A:探索活動",
+     "A:本週精選",
+     "A:探索活動",
+     "A:活動詳細資料",
+     "name",
+     "consent",
+     "review"
+    ],
+    "tabindex": "1"
+   }
+  },
+  "O02": {
+   "fixed": {
+    "firstAfterToggle": "step-1",
+    "status": "已完成第 1 步。"
+   },
+   "variant": {
+    "firstAfterToggle": "step-3",
+    "status": "尚未完成前一步，請從第 1 步開始。"
+   }
+  },
+  "O03": {
+   "fixed": {
+    "afterEmail": [
+     "consent",
+     "review"
+    ]
+   },
+   "variant": {
+    "afterEmail": [
+     "review",
+     "consent"
+    ]
+   }
+  },
+  "K01": {
+   "fixed": {
+    "enter": "true",
+    "space": "true",
+    "mouse": "true",
+    "tag": "BUTTON"
+   },
+   "variant": {
+    "enter": "false",
+    "space": "false",
+    "mouse": "true",
+    "tag": "DIV"
+   }
+  },
+  "K02": {
+   "fixed": {
+    "enter": "true",
+    "space": "false",
+    "mouseClickFrom": "false",
+    "mouseAfter": "true",
+    "agendaVisible": true
+   },
+   "variant": {
+    "enter": "false",
+    "space": "false",
+    "mouseClickFrom": "false",
+    "mouseAfter": "true",
+    "agendaVisible": true
+   }
+  },
+  "K03": {
+   "fixed": {
+    "seq": [
+     "Tab→close-guide",
+     "Shift+Tab→guide-region",
+     "Escape→open-guide",
+     "Tab→agenda-toggle",
+     "Tab→step-1"
+    ],
+    "closeTabindex": "n/a"
+   },
+   "variant": {
+    "seq": [
+     "Tab→guide-region",
+     "Shift+Tab→guide-region",
+     "Escape→guide-region",
+     "Tab→guide-region",
+     "Tab→guide-region"
+    ],
+    "closeTabindex": "-1"
+   }
+  },
+  "F01": {
+   "fixed": {
+    "reachedByTab": true,
+    "style": {
+     "outline": "solid 3px",
+     "boxShadow": "none"
+    }
+   },
+   "variant": {
+    "reachedByTab": true,
+    "style": {
+     "outline": "none 3px",
+     "boxShadow": "none"
+    }
+   }
+  },
+  "F02": {
+   "fixed": {
+    "onOpen": "dialog-title",
+    "afterTab": "dialog-cancel"
+   },
+   "variant": {
+    "onOpen": "review",
+    "afterTab": "dialog-cancel"
+   }
+  },
+  "F03": {
+   "fixed": {
+    "Escape": "review",
+    "dialog-cancel": "review",
+    "dialog-confirm": "review"
+   },
+   "variant": {
+    "Escape": "body",
+    "dialog-cancel": "body",
+    "dialog-confirm": "body"
+   }
+  },
+  "S01": {
+   "fixed": {
+    "alt": "從校園北門直走至圖書館，搭乘電梯至二樓 201 教室；無障礙入口位於圖書館東側。"
+   },
+   "variant": {
+    "alt": "午餐菜單：咖哩飯與紅茶"
+   }
+  },
+  "S02": {
+   "fixed": {
+    "text": "閱讀活動退費與取消辦法",
+    "href": "#rules",
+    "parentText": "閱讀活動退費與取消辦法"
+   },
+   "variant": {
+    "text": "按此",
+    "href": "#rules",
+    "parentText": "按此"
+   }
+  },
+  "S03": {
+   "fixed": {
+    "role": "status",
+    "live": "polite",
+    "text": "報名成功！你已取得 11 月 18 日活動的模擬席位。",
+    "focus": "review"
+   },
+   "variant": {
+    "role": null,
+    "live": null,
+    "text": "報名成功！你已取得 11 月 18 日活動的模擬席位。",
+    "focus": "review"
+   }
+  }
+ },
+ "extras": {
+  "filterCount_fixed": {
+   "before": "本期 2 場活動",
+   "after": "本期 2 場活動",
+   "cardsAfter": 1,
+   "liveRegions": 0
+  },
+  "emailFieldError_fixed": {
+   "emailInvalid": "true",
+   "emailDescribedby": "email-hint",
+   "consentInvalid": null,
+   "summary": "請確認報名資料\n\n填寫姓名、有效電子郵件，並勾選活動規範後，即可繼續。",
+   "fieldErrors": [
+    "請填寫姓名。"
+   ]
+  },
+  "emailOnlyInvalid_fixed": {
+   "focus": "email",
+   "summary": "請確認報名資料\n\n填寫姓名、有效電子郵件，並勾選活動規範後，即可繼續。",
+   "fieldErrors": []
+  },
+  "all_dialog": {
+   "onOpen": "review",
+   "tab1": "consent",
+   "tab2": "dialog-cancel"
+  },
+  "fixed_dialog_success_focus": {
+   "focus": "review"
+  }
+ }
+}
